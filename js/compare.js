@@ -40,7 +40,7 @@ function renderTable(selected) {
   for (const model of selected) {
     const link = document.createElement('a');
     link.textContent = model.model;
-    link.href = '/produk/' + model.slug + '/';
+    link.href = '/MiyakoStoreKarimun/produk/' + model.slug + '/';
     cell(header,'th','','col').append(link);
   }
   const fields = [...new Set(selected.flatMap((p) => Object.keys(p.specs)))];
@@ -75,7 +75,7 @@ function update(writeUrl = true) {
   renderTable(selected);
   if (list.length===1) {
     const a = document.createElement('a');
-    a.href = '/produk/' + list[0].slug + '/';
+    a.href = '/MiyakoStoreKarimun/produk/' + list[0].slug + '/';
     a.className='text-link'; a.textContent = 'Lihat detail ' + list[0].model;
     result.append(a);
   }
